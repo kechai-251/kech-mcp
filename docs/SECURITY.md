@@ -1,0 +1,2 @@
+# Security policy (draft — approve before publishing)
+Supported version: latest released 0.1.x once available. Report vulnerabilities privately through GitHub private vulnerability reporting if enabled; do not post exploit details or sensitive data in public issues. Maintainer must enable reporting and confirm monitored contact before release. Proposed acknowledgement target: 3 business days; triage target: 7 business days, not a guarantee. Coordinate disclosure and remediation with reporters. No authorization to test third-party systems is granted by this policy.

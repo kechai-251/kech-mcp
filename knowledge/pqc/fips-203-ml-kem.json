@@ -1,0 +1,33 @@
+{
+  "id": "nist-fips-203",
+  "slug": "fips-203-ml-kem",
+  "title": "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM)",
+  "summary": "NIST’s finalized key-encapsulation mechanism standard derived from CRYSTALS-Kyber, intended as a primary post-quantum key establishment scheme.",
+  "abstract": "FIPS 203 specifies ML-KEM, a module-lattice-based key-encapsulation mechanism designed to establish shared secrets over public channels in a manner intended to resist cryptanalytically relevant quantum computers. The standard was approved by the U.S. Secretary of Commerce in August 2024 as part of NIST’s first set of finalized PQC FIPS.",
+  "authors": [
+    "National Institute of Standards and Technology (NIST)"
+  ],
+  "publicationDate": "2024-08-13",
+  "updatedAt": "2024-08-13",
+  "lastReviewed": "2026-10-26",
+  "researchArea": "pqc-algorithms",
+  "researchType": "standard",
+  "publicationStatus": "external",
+  "originalResearch": false,
+  "sourceUrl": "https://csrc.nist.gov/pubs/fips/203/final",
+  "standardsRef": "FIPS 203",
+  "tags": [
+    "ML-KEM",
+    "Kyber",
+    "KEM",
+    "NIST",
+    "FIPS"
+  ],
+  "relatedResearch": [
+    "nist-fips-204",
+    "nist-fips-205",
+    "nist-pqc-project"
+  ],
+  "featured": true,
+  "lab": "pqc"
+}

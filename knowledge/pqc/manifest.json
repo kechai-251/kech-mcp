@@ -1,0 +1,13 @@
+{
+  "knowledgeVersion": "pqc-snapshot-2026-10-26",
+  "schemaVersion": "0.1.0",
+  "description": "Dated KECH-authored public NIST PQC research snapshot. Not live NIST data.",
+  "lastReviewed": "2026-10-26",
+  "records": [
+    "fips-203-ml-kem.json",
+    "fips-204-ml-dsa.json",
+    "fips-205-slh-dsa.json",
+    "nist-announces-first-finalized-pqc-fips.json",
+    "nist-post-quantum-cryptography-project.json"
+  ]
+}
