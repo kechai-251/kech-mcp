@@ -1,0 +1,30 @@
+{
+  "id": "nist-pqc-announcement",
+  "slug": "nist-announces-first-finalized-pqc-fips",
+  "title": "NIST Announces Approval of FIPS 203, 204, and 205 for Post-Quantum Cryptography",
+  "summary": "Official NIST news announcement of the first three finalized PQC FIPS (August 2024).",
+  "abstract": "On August 13, 2024, NIST announced Secretary of Commerce approval of FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA), marking the first finalized federal standards for post-quantum key establishment and digital signatures from the PQC project.",
+  "authors": [
+    "National Institute of Standards and Technology (NIST)"
+  ],
+  "publicationDate": "2024-08-13",
+  "updatedAt": "2024-08-13",
+  "lastReviewed": "2026-10-26",
+  "researchArea": "governance-standards",
+  "researchType": "technical-report",
+  "publicationStatus": "external",
+  "originalResearch": false,
+  "sourceUrl": "https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips",
+  "tags": [
+    "NIST",
+    "announcement",
+    "FIPS",
+    "PQC"
+  ],
+  "relatedResearch": [
+    "nist-pqc-project",
+    "nist-fips-203"
+  ],
+  "featured": false,
+  "lab": "pqc"
+}

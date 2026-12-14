@@ -1,0 +1,39 @@
+{
+  "name": "kech-mcp",
+  "version": "0.1.0",
+  "description": "Open-source MCP server for post-quantum cryptography, AI security, and agentic security intelligence.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kechai-251/kech-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kechai-251/kech-mcp/issues"
+  },
+  "homepage": "https://github.com/kechai-251/kech-mcp#readme",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.5.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@types/node": "22.19.1",
+    "tsx": "4.20.5",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}
