@@ -2,7 +2,7 @@
 
 Open-source MCP server for post-quantum cryptography, AI security, and agentic security intelligence.
 
-**Status:** v0.1 engineering baseline in progress. B02/B03 implemented: TypeScript scaffold, validated knowledge loader, and `kech_pqc_standard_lookup`. Remaining tools and production hardening are not implemented yet.
+**Status:** v0.1 engineering baseline in progress. B02–B04 implemented: TypeScript scaffold, validated knowledge loader, `kech_pqc_standard_lookup`, `kech_crypto_assess`, and `kech_pqc_readiness`. MCP/agent tools and production hardening are not implemented yet.
 
 License: Apache-2.0.
 
@@ -30,8 +30,8 @@ See [docs/LOCAL_RUN.md](docs/LOCAL_RUN.md) for details.
 | Tool | Status |
 |---|---|
 | `kech_pqc_standard_lookup` | Implemented (bundled snapshot lookup) |
-| `kech_crypto_assess` | Not yet (B04) |
-| `kech_pqc_readiness` | Not yet (B04) |
+| `kech_crypto_assess` | Implemented (inventory heuristics) |
+| `kech_pqc_readiness` | Implemented (six-control checklist proxy) |
 | `kech_mcp_audit` | Not yet (B05) |
 | `kech_agent_risk_assess` | Not yet (B05) |
 

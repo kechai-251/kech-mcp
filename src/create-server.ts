@@ -3,6 +3,8 @@ import {
   loadKnowledgeStore,
   type KnowledgeStore,
 } from "./domain/knowledge-loader.js";
+import { registerCryptoAssessTool } from "./tools/kech-crypto-assess.js";
+import { registerPqcReadinessTool } from "./tools/kech-pqc-readiness.js";
 import { registerPqcStandardLookupTool } from "./tools/kech-pqc-standard-lookup.js";
 
 export const SERVER_NAME = "kech-mcp";
@@ -25,6 +27,15 @@ export function resetKnowledgeCache(): void {
   knowledgeStorePromise = undefined;
 }
 
+function registerBaselineTools(
+  server: McpServer,
+  store: KnowledgeStore,
+): void {
+  registerPqcStandardLookupTool(server, store);
+  registerCryptoAssessTool(server, store);
+  registerPqcReadinessTool(server, store);
+}
+
 /**
  * Builds a fresh McpServer for one request/session.
  * Knowledge is loaded once and closed over (fail-closed at first load).
@@ -37,7 +48,7 @@ export async function createKechServer(
     name: SERVER_NAME,
     version: SERVER_VERSION,
   });
-  registerPqcStandardLookupTool(server, store);
+  registerBaselineTools(server, store);
   return server;
 }
 
@@ -50,6 +61,6 @@ export function createKechServerFromStore(store: KnowledgeStore): McpServer {
     name: SERVER_NAME,
     version: SERVER_VERSION,
   });
-  registerPqcStandardLookupTool(server, store);
+  registerBaselineTools(server, store);
   return server;
 }
