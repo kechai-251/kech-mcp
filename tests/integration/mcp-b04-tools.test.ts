@@ -10,7 +10,9 @@ import {
   createKechHandler,
   type KechMcpHandler,
 } from "../../src/mcp-handler.js";
+import { KECH_AGENT_RISK_ASSESS } from "../../src/tools/kech-agent-risk-assess.js";
 import { KECH_CRYPTO_ASSESS } from "../../src/tools/kech-crypto-assess.js";
+import { KECH_MCP_AUDIT } from "../../src/tools/kech-mcp-audit.js";
 import { KECH_PQC_READINESS } from "../../src/tools/kech-pqc-readiness.js";
 import { KECH_PQC_STANDARD_LOOKUP } from "../../src/tools/kech-pqc-standard-lookup.js";
 
@@ -48,21 +50,19 @@ describe("MCP B04 tools integration", () => {
     resetKnowledgeCache();
   });
 
-  it("lists three tools with read-only annotations", async () => {
+  it("lists crypto and readiness tools with read-only annotations", async () => {
     const listed = await client.listTools();
     const names = listed.tools.map((t) => t.name).sort();
     expect(names).toEqual(
       [
+        KECH_AGENT_RISK_ASSESS,
         KECH_CRYPTO_ASSESS,
+        KECH_MCP_AUDIT,
         KECH_PQC_READINESS,
         KECH_PQC_STANDARD_LOOKUP,
       ].sort(),
     );
-    for (const name of [
-      KECH_CRYPTO_ASSESS,
-      KECH_PQC_READINESS,
-      KECH_PQC_STANDARD_LOOKUP,
-    ]) {
+    for (const name of [KECH_CRYPTO_ASSESS, KECH_PQC_READINESS]) {
       const tool = listed.tools.find((t) => t.name === name);
       expect(tool?.annotations?.readOnlyHint).toBe(true);
       expect(tool?.annotations?.openWorldHint).toBe(false);

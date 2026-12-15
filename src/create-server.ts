@@ -3,7 +3,9 @@ import {
   loadKnowledgeStore,
   type KnowledgeStore,
 } from "./domain/knowledge-loader.js";
+import { registerAgentRiskAssessTool } from "./tools/kech-agent-risk-assess.js";
 import { registerCryptoAssessTool } from "./tools/kech-crypto-assess.js";
+import { registerMcpAuditTool } from "./tools/kech-mcp-audit.js";
 import { registerPqcReadinessTool } from "./tools/kech-pqc-readiness.js";
 import { registerPqcStandardLookupTool } from "./tools/kech-pqc-standard-lookup.js";
 
@@ -34,6 +36,8 @@ function registerBaselineTools(
   registerPqcStandardLookupTool(server, store);
   registerCryptoAssessTool(server, store);
   registerPqcReadinessTool(server, store);
+  registerMcpAuditTool(server, store);
+  registerAgentRiskAssessTool(server, store);
 }
 
 /**

@@ -37,4 +37,4 @@ Bundled records load from `knowledge/pqc/` at startup. Malformed JSON or schema 
 
 ## MCP Inspector (optional)
 
-Point Inspector at `http://127.0.0.1:3100/mcp` after `npm run dev`. Registered tools in this baseline: `kech_pqc_standard_lookup`, `kech_crypto_assess`, `kech_pqc_readiness`.
+Point Inspector at `http://127.0.0.1:3100/mcp` after `npm run dev`. All five v0.1 tools are registered: `kech_pqc_standard_lookup`, `kech_crypto_assess`, `kech_pqc_readiness`, `kech_mcp_audit`, `kech_agent_risk_assess`.
